@@ -1,0 +1,21 @@
+---
+court: "Cour constitutionnelle du Burundi"
+date: 2004-07-19
+number: "RCCB 96"
+url: "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/RCCB_96.pdf"
+source: "Cour constitutionnelle du Burundi, https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/RCCB_96.pdf"
+---
+
+# Cour constitutionnelle, arrêt RCCB 96 du 2004-07-19
+
+w , REPUBLIQUE DU BURUNDI MINISTERE DE LA JUSTICE COUR CONSTITUTIONNELLE. RCCB 96 ARRET N° RCCB 96 RENDU PAR LA COUR CONSTITUTIONNELLE DU Bl:RUNDI EN MATIERE DE CONSTAT DE VACANCE DE SIEGE D'UN DEPUTE.
+
+Vu la lettre n 0 130IPANIl 0612004 datée du 25 juin 2004 par laquelle le Président de l'Assemblée Nationale de Transition demande à la Cour Constitutionnelle de constater la vacance du siège du député NDAKABAHIZI Jean Marie;
+
+Vu l'enrôlement de la requête au greffe de la Cour en date du 30 juin 2004 et son inscription sous le numéro RCCB 96 ; Yu le rapport d'un membre de la Cour sur l'appréciation de la requête susmentionnée; Yu l'examen de la requête en date du 19 juillet 2004; après quoi la Cour prit la cause en délibéré pour rendre l'arrêt suivant: ~~;;'0QijE -:;;, ,-";, ,:, ,P.-9v o . '. ' . .", ',. 1.Sur la régularité de la saisine. l'~' -'", ", '/ ~') 1 \ \. Attendu qu'en matière de constat de vacance de siège d' té, la Cour Consti~on ;:lle est saisie par le Bureau de l'Assemblée Nationale de Tral' .,~ , e!lt,~ . e 31 de la loi na 1/018 du 29 novembre 2001 portant Instauration du l"'8I:ual'~":n_ttd~ur.ti·'\ . ' Attendu que dans le cas d'espèce, la Cour a été saisie par le seul Président de l'Assemblée Nationale de Transition par la lettre ci haut citée et qu'à première vue, il Y a lieu de penser que la requête a été introduite par une personne non habilitée; Attendu cependant qu'au vu du procès-verbal ayant sanctionné la réunion du Bureau de l'Assemblée Nationale de Transition tenue le 7 juin 2004 et ayant décidé de saisir la Cour Constitutionnelle pour constater la vacance du siège du député précité, il est aisé de constater que le Président de l'Assemblée Nationale de Transition, étant lui aussi membre du Bureau de l'Assemblée Nationale de Transition, a agi sur recommandation de cet organe; Attendu que de ce qui précède il y a lieu de dire que la saisine est donc régulière. 2.Sur la compétence de la cour. • Attendu que l'article 31 de la loi na 1/018 du 29 novembre 2001 portant Instauration du Parlement de Transition stipule que « .... .la vacance est constatée par un arrêt de la Cour Constitutionnelle.... )) ; Attendu que dans le cas présent, la Cour est effectivement saisie pour constater la vacance du siège du député ci haut nommé; ~ '1! ~ ~~ 't Que partant la Cour est compétente pour statuer sur cette requête. 3.Du constat de vacance du siège du député NDAKABAHIZI Jean Marie . Attendu qu'en vertu de l'article 123 de la Constitution de Transition ainsi que de l'article 30 de la loi nO 1/018 du 29 novembre 2001 portant Instauration du Parlement de Transition ,le mandat d'un député prend fin en cas de vacance constatée par suite notamment de décès; Attendu que le député NDAKABAHIZI Jean Marie est décédé le 3 juin 2004 comme le montre le certificat de décès établi par un médecin du Gouvernement; Attendu que par conséquent le siège du député NDAKABAHIZI Jean Marie est vacant; PAR TOUS CES MOTIFS, La Cour Constitutionnelle;
+
+Vu la Constitution de Transition de la République du Burundi;
+
+Vu la loi n° 1/018 du 19 décembre 2002 portant Organisation et Fonctionnement de la Cour Constitutionnelle ainsi que la procédure applicable devant elle;
+
+Vu la loi nO 1/018 du 29 novembre 2001 portant Instauration du Parlement de Transition Statuant sur requête du Président de l'Assemblée Nationale de Transition, après en avoir délibéré conformément à la loi; -Déclare la saisine régulière. -Se déclare compétente pour statuer sur la requête. -Déclare vacant le siège du député NDAKABAHIZI Jean Marie. Ainsi arrêté et rendu à Bujumbura en audience publique du 19 juillet 2004 où siégeaient: Elysée NDA YE , Président du siège; Domitille BARANClRA , Pascal BARANDAGIYE , Gilbert NIMllBONA et Jean MAKENGA tous membres; assistés de Irène NIZIGAMA, Greffier. Membres du siège Président du siège Elysée NDA YE Pascal BARANDAeJÎY Gilbert NIMUBONA JeanMAKEN
