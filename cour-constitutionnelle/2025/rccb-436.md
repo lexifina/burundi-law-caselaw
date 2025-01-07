@@ -1,0 +1,295 @@
+---
+court: "Cour constitutionnelle du Burundi"
+date: 2025-01-07
+number: "RCCB 436"
+url: "https://courconstitutionnelle.gov.bi/wp-content/uploads/2025/01/RCCB-436_08012025094307.pdf"
+source: "Cour constitutionnelle du Burundi (courconstitutionnelle.gov.bi)"
+text_source: "text by OCR (Tesseract 5.4, tessdata_fast, fra, 300 dpi) of the scanned PDF the court publishes (no text layer)"
+---
+
+# Cour constitutionnelle, arrêt RCCB 436 du 2025-01-07
+
+REPUBLIQUE DU BURUNDI
+
+RAVAL 2
+
+COUR CONSTITUTIONNELLE
+
+,
+République du Burundi
+
+Au nom du peuple Murundi
+
+la cour constitutionnelle a rendu
+
+l'arrêt suivant:
+
+fl
+
+ARRET RCCB 436
+
+ARRET RCCB 436 RENDU PAR LA COUR CONSTITUTIONNELLE DU
+BURUNDI _SIEGEANT __EN MATIERE __ DE CONTROLE __ DE
+REGULARITE DES ELECTIONS LEGISLATIVES
+
+Vu la lettre du 02/01/ 2025 par laquelle Monsieur Anicet NIYONKLURU,
+Président du Parti Conseil des Patriotes (CDP) a saisi la Cour de Céans d’un
+recours contre le rejet par la CENI de ses listes des candidats députés que ledit
+Parti avait présentées pour les élections de 2025, dans les provinces
+BUJUMBURA, BUHUMUZA, BUTANYERERA et BURUNGA;
+
+Vu l’enregistrement de la requête au greffe de la Cour en date du 03/01/ 2025 et
+son enrôlement le même jour sous le numéro RCCB 436 ;
+
+Ouf le rapport d’un membre de la Cour ;
+
+Vu l’examen de la requête en date du 07 /01/ 2025 après quoi la Cour prit la cause
+en délibéré pour rendre l’arrêt ainsi qu’il suit :
+
+1. Sur la régularité de la saisine
+
+Considérant qu’en l'espèce la requête par laquelle Monsieur Anicet
+NIYONKURU Président du Parti CDP, attaque devant la Cour de Céans le rejet
+par la CENI des listes des candidats députés que ledit parti avait présentées pour
+les élections de 2025 et ce, conformément au prescrit de l’article132 de la loi
+organique N°1/12 du 5/6/2024 portant Modification de la loi organique N°1/11
+du 20/5/2019 portant Code électoral qui reconnaissent aux partis politiques,
+coalitions de partis politiques ou candidats indépendants ou à toute personne
+figurant sur la liste de candidats, de porter sa contestation devant la Cour
+Constitutionnelle en cas de rejet de sa candidature ;
+
+Que selon la même disposition, le requérant doit saisir la Cour constitutionnelle
+dans un délai de quarante- huit heures suivant la signification de la décision de
+rejet ;
+
+Gensidéant me dans la préene cause, la Cour ests saisie par un parti politique
+
+Stones 7
+
+NIYONKURU par la lettre datée du 02/01/2025, enregistrée et enrôlée le même
+jour par le greffe sous le numéro RCCB 436;
+
+Considérant qu’au regard des dispositions pertinentes du Code Electoral et de la
+loi organique N°1/28 du 30/12/2024 portant Modification de la loi organique
+N°1/20 du 03/8/2019 portant organisation et fonctionnement de la Cour
+Constitutionnelle et la procédure applicable devant elle, le parti CDP, a qualité
+pour saisir la Cour de Céans;
+
+Considérant par ailleurs que les formalités prescrites respectivement d’une part
+à l’article 24 alinéa 3 de la loi organique régissant la Cour Constitutionnelle et à
+l’article 45 alinéa 5 du Règlement intérieur de la Cour qui disposent que si la
+Cour est saisie par une personne physique ou morale, le Ministère Public, un quart
+des députés, un quart des sénateurs, les autorités visées à l’alinéa premier doivent
+être avisées, et d’autre part à l’article 45 alinéa 1 du même Règlement en rapport
+avec la forme de la saisine qui dispose que la Cour est saisie par une requête
+écrite adressée au Président de la Cour et que la requête doit être motivée, ont été
+toutes observées ;
+
+Considérant que de tout ce qui précède, la saisine de la Cour est par conséquent
+régulière;
+
+2. Sur la Compétence de la Cour de Céans
+
+Considérant qu’en matière électorale la Cour Constitutionnelle tire sa compétence
+de l’article 234, quatrième tiret aux termes qui dispose: «La Cour
+constitutionnelle est compétente pour : statuer sur la régularité des élections
+présidentielles, législatives et des référendums et en proclamer les résultats
+définitifs »;
+
+Considérant que la loi régissant la Cour Constitutionnelle en son article 22 point
+4 abonde dans ce même sens ;
+
+Considérant que selon l’article 132 du Code électoral, en cas de rejet de
+candidature, la contestation peut être portée par le parti politique, coalitions ou
+candidats indépendants ou toute personne figurant sur la liste des candidats devant
+la Cour Constitutionnelle qui dispose d’un délai de huit jours calendrier pour
+statuer ;
+
+Considérant qu’aux termes de l’article 8 du Règlement intérieur de la Cour, la
+Cour Constitutionnelle statue sur l’éligibilité des candidats présidentiels et
+parlementaires. Elle contrôle la régularité, la transparence et la sincérité des
+résultats du référendum, des élections présidentielles et ée RUES SES
+
+\©\
+
+\
+
+De
+Ps
+
+3
+nn.
+
+lutionnete _Z
+
+ns
+}
+%
+
+…
+/
+
+Considérant qu’en l’espèce, la Cour est saisie d’une requête en contestation du
+rejet par la CENI des liste des candidats députés du parti CDP aux élections
+législatives de 2025 dans les Provinces de BUJUMBURA, BUHUMUZA,
+BUTANYERERA et BURUNGA ;
+
+Considérant qu’il s’en suit par conséquent que la Cour est compétente pour statuer
+sur la présente requête;
+
+3. Sur la recevabilité de la requête
+
+Considérant en l’espèce que l’objet de la saisine, est le rejet par la CENT des listes
+de candidats députés du parti CDP indiquées ci-haut aux élections législatives de
+225 ;
+
+Considérant que selon le prescrit de l’article 132 de la loi organique N°1/12 du
+5/6/2024 portant Modification de la loi organique N°1/11 du 20/5/2019 portant
+Code électoral, le requérant doit saisir la Cour Constitutionnelle dans les quarante-
+huit heures suivant la décision de rejet;
+
+Considérant qu’il ressort de l’analyse des pièces du dossier, que l’action du
+requérant a été intentée devant la Cour de Céans dans les délais légaux;
+
+Considérant qu’ayant présenté des candidats députés, le parti CDP avait un intérêt
+à participer aux élections législatives de 2025;
+
+Considérant que le rejet de la CENI des listes des candidats du parti CDP a porté
+préjudice cet intérêt dudit parti;
+Considérant que la participation aux élections est un droit reconnu par la
+
+Constitution de la République du Burundi et par des lois particulières, aux partis
+politiques, coalitions de partis politiques et aux indépendants ;
+
+Que par conséquent, le requérant dispose d’un intérêt juridiquement protégé pour
+agir devant la Cour de Céans;
+
+Considérant qu’il ressort de tout ce qui précède que l’action mue par le parti CDP
+est recevable;
+
+4, Sur le fond
+
+Considérant que le parti CDP avait déposé à la CENI les listes des candidats
+députés pour les élections de 2025 dans toutes les provinces du pays ;
+
+Considérant qu’aux déclarations du parti CDP, les listes des candidats députés des
+province BUJUMBURA, BUHUMUZA, BUTANYERERA et BURUNG:A, ont,
+à tort, été rejetées par la CENI pour non-conformité à l’article 108 du un: FE
+Electoral en ce qui concerne les équilibres ethniques et de genre
+
+Nr À) /
+
+Xe
+NQ:
+
+Considérant que le requérant sollicite de la Cour que lesdites listes des candidats
+députés dans les quatre circonscriptions électorales précisées soient déclarées
+conformes à l’article 108 du Code électoral, ou de lui permettre de les réviser pour
+leur acceptation ;
+
+Considérant que la CENI a, par sa lettre Réf CENI/14/2025 du 06/01/2025,
+réaffirmé que les listes des candidats du Parti CDP dans les provinces précisées
+ci-haul n’ont pas respecté le prescrit de l’article 108 alinéa premier sur l’équilibre
+ethnique et genre ;
+
+Considérant que la CENT relève aussi le fait que ce même Parti n’a pas présenté
+le dossier du candidat numéro 26 sur la liste de BUHUMUZA du nom de
+NIZIGIYVIMANA Pascasie ;
+
+Considérant en outre que la CENI constate que la liste des candidats du Parti CDP
+en Province BUJUMBURA comporte le nom du député Gaston SINDIMWO qui
+occupe encore un siège à l’Assemblée Nationale au nom du Parti UPRONA ;
+
+Considérant la jurisprudence de la Cour spécialement dans l’arrêt RCCB 376 où
+il est établi que la CENI, avant la signification de l’acceptation ou du rejet des
+dossiers de candidature, a eu à donner des délais supplémentaires aux candidats
+aux scrutins le souhaitant afin de compléter leurs dossiers ;
+
+Considérant que la publication de la liste définitive des candidats n’a pas encore
+eu lieu ;
+
+Considérant que légalement, rien n'empêche la CENI de permettre aux partis
+politiques, coalitions ou indépendants de compléter leurs dossiers ou procéder à
+certains ajustements ou réaménagements afin de se conformer à la loi, aussi
+longtemps que la publication de la liste définitive des candidats n’a pas encore eu
+lieu;
+
+Considérant la demande du requérant tendant à lui permettre de réaménager les
+listes recalées afin de se conformer à la loi ;
+
+Considérant le calendrier électoral pour les échéances de 2025 établi par la CENT ;
+
+Considérant qu’il convient d’accéder à la demande du requérant pour lui permettre
+de réaménager les listes des candidats députés rejetées endéans 3 jours calendaires
+à compter de la signification de l’arrêt ;
+
+Riu ed /
+
+PAR TOUS CES MOTIFS
+
+La Cour Constitutionnelle ;
+
+Vu la loi organique N°1/28 du 30/12/2024 portant modification de la loi
+organique N°1/20 du 03/8/2019 portant Organisation et Fonctionnement de la
+Cour Constitutionnelle et la procédure applicable devant elle ;
+
+Vu la loi organique N°1/12 du 5/6/2024 portant Modification de la loi organique
+N°1/11 du 20.5.2019 portant Code électoral ;
+
+Vu le Règlement intérieur du 3 1août 2020 de la Cour Constitutionnelle ;
+Statuant sur la requête du parti CDP ;
+
+Après en avoir délibéré conformément à la loi ;
+
+1°. Déclare régulière la saisine du parti CDP ;
+
+2°. Se déclare compétente pour examiner la requête ;
+
+3°. Dit pour droit que la demande du parti CDP est recevable ;
+
+4°, Dit pour droit que la demande du Parti CDP est partiellement fondée ;
+
+5° Accède à la demande du requérant et lui permet de réaménager les listes des
+candidats députés des provinces BUJUMBURA, BUHUMUZA,
+BUTANYERERA, BURUNGA et d’extraire le nom de Gaston SINDIMWO de
+la liste de BUJUMBURA endéans 3 jours calendaires à compter de la signification
+de l’arrût ;
+
+6°. Ordonne que le présent arrêt soit notifié au requérant, à la CENT et publié au
+Bulletin Officiel du Burundi.
+
+Ainsi arrêté et prononcé à Bujumbura en audience publique du 07/01/2025 où
+siégeaient : Valentin BAGORIKUNDA : Président, Emmanuel
+NTAHOMVUKIYE : Vice Président; Liboire NKURUNZIZA, Salvator
+NTIBAZONKIZA, Jean Auastase HHCUBURUNDI ct Georges BIGIRIMANA,
+Membres ; assistés de Irène NIZIGAMA : Greffier.
+
+Président : Vice-Président :
+Valentin BAGORIKUNDA se Emmanuel NTAHOMVUKIYE ef
+
+Les membres :
+
+Liboire NKURUNZIZA | Jean Anastase HICUBURUNDI Se /
+
+Salvator NTIBAZONKIZA AA Georges BIGIRIMANA “
+
+Greffier: Irène NIZIGAMA C |
+
+$,
+
+YU
+& L DS
+[@] { ae] Ç
+\e)
+{
+
+=
+a
+fire:
+DL
+
+Pour Cople certifiée
+Bujumbura Je NE à lribina
+
+ë AR ES
+cé de MAR
